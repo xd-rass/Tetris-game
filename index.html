@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Tetris</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Simple Tetris</h1>
+    <div class="game-area">
+      <canvas id="game" width="300" height="600"></canvas>
+      <aside class="sidebar">
+        <div class="panel">
+          <h3>Score</h3>
+          <div id="score">0</div>
+        </div>
+        <div class="panel">
+          <h3>Next</h3>
+          <canvas id="next" width="120" height="120"></canvas>
+        </div>
+        <div class="panel controls">
+          <button id="startBtn">Start</button>
+          <button id="pauseBtn">Pause</button>
+        </div>
+        <div class="panel small">
+          <h4>Controls</h4>
+          <ul>
+            <li>← / → : move</li>
+            <li>↑ : rotate</li>
+            <li>↓ : soft drop</li>
+            <li>Space : hard drop</li>
+            <li>P : pause</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+    <footer>
+      Built with HTML/CSS/JS — open `index.html` in your browser to play.
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
